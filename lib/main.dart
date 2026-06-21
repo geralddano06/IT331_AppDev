@@ -76,7 +76,7 @@ class LoginPage extends StatelessWidget {
 
               Text(
 
-                "Login to break",
+                "Login to status",
 
                 style: TextStyle(
 
